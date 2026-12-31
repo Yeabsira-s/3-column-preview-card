@@ -1,0 +1,101 @@
+ *{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+
+ }
+ :root{
+  --gold: hsl(31,77%,52%);
+  --cyan: hsl(184,100%,22%);
+  --green: hsl(179,100%,13%);
+  --white-text:hsla(0,0%,100%,0.75);
+  --light-bg:hsl(0,0%,95%);
+ }
+ body{
+  background-color: var(--light-bg);
+  font-family: 'Lexend Deca',sans-serif;
+  font-size: 0.9375rem;
+  padding: 2rem 1.5rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+ }
+
+ .card-container{
+  max-width: 20.5rem;
+  margin: auto;
+  border-radius: 0.5rem;
+  overflow: hidden;
+ }
+ .card{
+  padding: 3rem;
+  color: var(--white-text);
+ }
+ .sedans{
+  background-color: var(--gold);
+}
+ .suv{
+  background-color: var(--cyan);
+}
+ .luxury{
+  background-color: var(--green);
+}
+ .card h2{
+  font-family: 'Big Shoulder',sans-serif;
+  font-size: 2.5rem;
+  color: var(--light-bg);
+  text-transform: uppercase;
+  margin: 1.5rem 0;
+ }
+
+.btn{
+  display: inline-block;
+  background-color: var(--light-bg);
+  padding: 0.75rem 2rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  border: 2px solid var(--light-bg);
+  transition: 0.3s;
+}
+
+.sedans .btn{color: var(--gold);}
+.suv .btn{color: var(--cyan);}
+.luxury .btn{color: var(--green);}
+
+.btn:hover,
+.btn:focus-visible{
+  background-color: transparent;
+  color: var(--light-bg);
+}
+@media(min-width: 48rem) {
+  .card-container{
+    display: flex;
+    max-width: 57.5rem;
+  
+}
+.card{
+  flex: 1;
+}
+ .card p{
+  line-height: 1.6;
+  margin-bottom:5rem;
+ }
+}
+.sr-only{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip:rect(0,0,0,0);
+
+}
+    .attribution { font-size: 0.75rem; 
+      text-align: center;
+      margin-top: 1.5rem;
+     }
+    
+  .attribution a{
+    color: hsl(228,45%,44%);
+  }
