@@ -25,8 +25,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Github Repository](https://your-solution-url.com)
-- Live Site URL: [Live Demo](https://your-live-site-url.com)
+- Solution URL: [Github Repository](https://github.com)
+- Live Site URL: [Live Demo](https://yeabsira-s.github.io/3-column-preview-card/)
 
 ## My process
 
@@ -36,8 +36,6 @@ Users should be able to:
 - CSS custom properties
 - Flexbox
 - Mobile-first workflow
-
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
 
 ### What I learned
 I learned how to structure a webpage using semantic HTML5 tags('<main>','<article>') and build a responsive layout using a mobile-first workflow,CSS variables and Flexbox.
